@@ -1,7 +1,11 @@
 # Supply Chain & Delivery Performance Dashboard (Power BI)
 
 ! [Executive Overview](executive_overview.png)
+
+
 ! [Logistics & Bottlenecks](logistics_bottlenecks.png)
+
+
 
 ## Project Overview
 An interactive two-page Power BI report analyzing **180,000+ orders** from the DataCo Smart Supply Chain dataset to evaluate revenue performance, profit margins, and shipping SLA bottlenecks across global markets and shipping tiers.
