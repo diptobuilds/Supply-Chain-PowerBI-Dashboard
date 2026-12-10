@@ -1,9 +1,10 @@
 # Supply Chain & Delivery Performance Dashboard (Power BI)
 
-! [Executive Overview](executive_overview.png)
+## 1. Executive Overview
+![Executive Overview](executive_overview.png)
 
-
-! [Logistics & Bottlenecks](logistics_bottlenecks.png)
+### 2. Logistics & Delivery Bottlenecks
+![Logistics & Bottlenecks](logistics_bottlenecks.png)
 
 
 
