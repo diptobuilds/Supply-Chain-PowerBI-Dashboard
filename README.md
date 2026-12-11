@@ -15,9 +15,9 @@ An interactive two-page Power BI report analyzing **180,000+ orders** from the D
 * **Interactive Filtering:** Configured cross-filtering slicers across `Shipping Mode` and `Market` to isolate operational bottlenecks.
 
 ## Key Analytical Findings
-* **Overall Performance:** Generated **$5.0M** in total sales and **$511K** in profit (**10.9%** profit margin) across **21K** orders, with an overall **On-Time Delivery rate of 17.6%**[cite: 4].
-* **Shipping Tier vs. Geography:** **54.3%** of orders carry late-delivery risk, and this rate remains consistent across all global markets (`Africa`, `Europe`, `LATAM`, `Pacific Asia`, `USCA`)—indicating that delays stem from **shipping tier execution** rather than regional geography[cite: 5].
-* **Tier Bottlenecks:** **Second Class** averages ~2.0 days behind schedule and **First Class** exhibits ~95% late-delivery risk due to tight SLA windows, whereas **Standard Class** reliably meets its scheduled delivery window[cite: 5].
+* **Overall Performance:** Generated **$5.0M** in total sales and **$511K** in profit (**10.9%** profit margin) across **21K** orders, with an overall **On-Time Delivery rate of 17.6%**.
+* **Shipping Tier vs. Geography:** **54.3%** of orders carry late-delivery risk, and this rate remains consistent across all global markets (`Africa`, `Europe`, `LATAM`, `Pacific Asia`, `USCA`)—indicating that delays stem from **shipping tier execution** rather than regional geography.
+* **Tier Bottlenecks:** **Second Class** averages ~2.0 days behind schedule and **First Class** exhibits ~95% late-delivery risk due to tight SLA windows, whereas **Standard Class** reliably meets its scheduled delivery window.
 
 ## Files in This Repository
 * `Supply_Chain_Portfolio.pbix` — Complete Power BI Desktop file (Data Model, DAX measures, and visuals)
